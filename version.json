@@ -1,0 +1,11 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.453",
+  "date": "2026-12-12",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.453/tslsentryd-arm64",
+  "sha256": "a1c3fa995f688392f135c54b67ec4e9e0d00641a1fbed9717c36fdbb1bcb9701",
+  "size": 12648610,
+  "notes": "SY910 (RK3528) 移植：无风扇/单射频热点自动策略/MPP硬解/存储重建与USB写入防掉盘调优"
+}
