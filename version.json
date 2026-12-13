@@ -1,0 +1,11 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.454",
+  "date": "2026-12-13",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.454/tslsentryd-arm64",
+  "sha256": "249d6dc9983d9591d079eec64a24a16a91715ee5c45fece7bcdc1b2a145f0c9b",
+  "size": 12648610,
+  "notes": "内置实时日志回传默认地址与设备标识，优化 CarPlay 诊断日志"
+}
