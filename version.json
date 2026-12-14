@@ -1,0 +1,15 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.455",
+  "date": "2026-12-14",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.455/tslsentryd-arm64",
+  "sha256": "ba9d31685058fc791bef9767ade30bc8aed874d7c5a1eb7b301ace67ce0d458e",
+  "size": 12648610,
+  "notes": [
+    "新增 CarPlay 切网/IP 变化时自动同步 DuckDNS A 记录",
+    "内置实时日志回传与诊断包上传，支持设备 ID 区分",
+    "仓库新增 SY910 安全开机优化脚本 scripts/sy910-boot-optimize.sh（~84s -> ~25s）"
+  ]
+}
