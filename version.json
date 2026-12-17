@@ -2,10 +2,10 @@
   "app": "TSL哨兵云",
   "component": "tesla-sentry-go",
   "channel": "stable",
-  "version": "3.2.456",
+  "version": "3.2.457",
   "date": "2026-12-17",
-  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.456/tslsentryd-arm64",
-  "sha256": "c185a357ca3453e511c3b96511c69537bdce048e4368e57696691402",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.457/tslsentryd-arm64",
+  "sha256": "9f7622ffc951b8e462729cfb70884aa676ba62b6d57b8e3daff8f03588813774",
   "size": 19100489,
   "notes": [
     "热点支持常开模式、5GHz 149 信道与电源键强制拉起热点",
