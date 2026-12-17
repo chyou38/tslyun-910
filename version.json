@@ -5,8 +5,8 @@
   "version": "3.2.457",
   "date": "2026-12-17",
   "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.457/tslsentryd-arm64",
-  "sha256": "9f7622ffc951b8e462729cfb70884aa676ba62b6d57b8e3daff8f03588813774",
-  "size": 19100489,
+  "sha256": "2cf0f03c920fbae7ab2f6d6187d5ff6dce31b8eb5983af9ad45dbc7b97776d9d",
+  "size": 19098993,
   "notes": [
     "热点支持常开模式、5GHz 149 信道与电源键强制拉起热点",
     "CarPlay 切网联动优化与离线联网检测应答完善",
