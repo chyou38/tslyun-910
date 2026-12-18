@@ -1,0 +1,14 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.459",
+  "date": "2026-12-18",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.459/tslsentryd-arm64",
+  "sha256": "c41029c33b2f48b10ef551db041573da59233bcbeb148b3fb7eb477121722404",
+  "size": 13435040,
+  "notes": [
+    "修复特斯拉车机浏览器弹窗关闭按钮及档位图标显示为乱码叉框（改用内联 SVG 矢量图标）",
+    "新增统一 Go 系统调优与配置收敛模块（sysprovision + /api/sysprovision），随 OTA 启动自动收敛内核写回、USB 防休眠、开机服务与启动参数"
+  ]
+}
