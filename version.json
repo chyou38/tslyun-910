@@ -1,0 +1,15 @@
+{
+  "app": "TSL哨兵云",
+  "component": "tesla-sentry-go",
+  "channel": "stable",
+  "version": "3.2.467",
+  "date": "2026-12-24",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.467/tslsentryd-arm64",
+  "sha256": "fcae8830f3d342b14e56d08b820f6653b3d09cbffc999ef795492b309a3e8161",
+  "size": 13566112,
+  "notes": [
+    "全模块安全加固与隐藏 Bug 修复：修复 app_token 绕过管理鉴权、notifyMu 广播死锁、notifySimAlert 竞态及高德直辖市逆地理编码解析失败",
+    "统一 OTG/Gadget 单一看门狗，修复 0 字节 UDC/LUN 写入、exFAT 挂载保护、空间守卫与存储初始化竞态，优化重启不掉 Wi-Fi 与双网卡检测",
+    "优化 CarPlay mDNS 组播与 mFi 空指针防护、日志上报序号去重与 SSE 限流、WebSocket 写入超时与流式 OTA 回滚、前端定时器泄漏与 DOM XSS"
+  ]
+}
