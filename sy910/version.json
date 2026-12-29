@@ -2,18 +2,16 @@
   "app": "TSL哨兵云",
   "component": "tesla-sentry-go",
   "channel": "stable",
-  "version": "3.2.474",
+  "version": "3.2.475",
   "date": "2026-12-29",
-  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.474/tslsentryd-arm64",
-  "sha256": "46d2cf9f33260db785c31c68666aa66964ff5c1a3fa3761bf20927a2354e78ca",
-  "size": 15204512,
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.475/tslsentryd-arm64",
+  "sha256": "69c1d28b668e2178c573a6c13cd309ca630b66166563b9c012abe36dc0bead2b",
+  "size": 15204514,
   "notes": [
-    "彻底修复异常断电导致 XFS 日志序列号错乱（Metadata LSN ahead of log, error -22）致使 /mnt/tsf-storage 挂载失败、虚拟 U 盘服务被跳过的致命隐患：新增 tsf-storage-mount.service 与开机/热启四层 XFS 自愈（健康盘毫秒级直通，脏日志自动 xfs_repair / xfs_repair -L 并即刻拉起虚拟 U 盘）；将 gadget 硬依赖改为 Wants/After，并将 fstab XFS 日志缓冲收紧为 logbufs=4,logbsize=32k",
-    "紧急修复 RK3528 共用 usb2-phy 深度复位可能连带断开外接 USB 数据盘的 P0 漏洞：检测到 ffdf0000.usb2-phy 与 USB Host (ff100000.usb) 共用时严禁解绑 PHY，仅安全复位 OTG dwc3；桌面未插车机时跳过深度复位",
-    "全面放大导出视频顶部遥测 HUD（三档自适应顶栏 pad 独立黑带不遮挡画面，宽屏 136px/880x124 卡片/54pt 车速，紧凑屏 108px 双行零重叠，无遥测精简时钟条）",
-    "修复全链路导出/转码与 2GB/USB2.0 稳定性：SEI 多片段拼接与 0xFF 解析、82℃ 温控与内存护栏、派生单并发防互杀与软编兜底、/dev/shm 清理与 EXDEV 兼容",
-    "修复存储与 OTG 护栏 P0/P1 漏洞：DataDiskActive 与 SpaceGuard 强制挂载点校验（杜绝断盘误删 /opt/tesla-sentry）、USB 维护模式与 suspended 休眠防误唤醒、移植 127.0.0.1:18080 APP 穿透隔离与 powerkey 电源键修复",
-    "修复飞书 Card JSON 2.0 并发与推送缺陷：共享 TLS 1.2 连接、修复同步死锁与凭证代数隔离、归档锁定互斥与全镜头校验、群聊与私聊交互加固",
-    "全面优化 SY910 (wlan0 / sprdwl_ng 单射频) 网络与内置 CarPlay：修复物理口 AP/STA 状态误判、扫描无路由后立即恢复自动热点、热点信道回退防循环、补齐 CGNAT 路由规则与 USB 网络切换互斥"
+    "内置 SY910 STA+AP 真并发驱动 (sprdwl_ng.ko 2.0-sta-ap-mcc)，OTA 更新重启后自动安装，无需单独刷驱动包",
+    "个人热点自动信道升级为 SCC 同信道并发优先（延迟 3-5ms 零丢包），支持 5G 80MHz、自定义 LAN 网段、网络详情弹窗，修复忘记 Wi-Fi 重启复活",
+    "彻底打通无线 CarPlay：修复 UNISOC 蓝牙大包丢包 (120B RFCOMM 分片)、mDNS 多播出口网卡绑定 ap0、修复 RequestScreen 误抢屏断流",
+    "修复缩略图泛白/绿屏花屏（改为纯软解 + 仅关键帧 -skip_frame nokey）",
+    "Apple HIG 级全局 UI 精简重构：8 页签对称布局、全站 iOS 胶囊开关、Apple 磨砂主题、网页居中确认弹窗、折叠区刷新记忆展开状态"
   ]
 }
