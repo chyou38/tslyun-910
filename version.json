@@ -2,16 +2,16 @@
   "app": "TSL哨兵云",
   "component": "tesla-sentry-go",
   "channel": "stable",
-  "version": "3.2.476",
+  "version": "3.2.477",
   "date": "2026-12-29",
-  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.476/tslsentryd-arm64",
-  "sha256": "c08f7c9bef18886701a33cb953fc7e9a0aebf93a65656cc4a09b835a91c0bc67",
+  "need_reboot": true,
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.477/tslsentryd-arm64",
+  "sha256": "913d90e4804044f53450473881841eb8d7852f1031ae48309a0b849bd0020554",
   "size": 15204514,
   "notes": [
-    "内置 SY910 STA+AP 真并发驱动 (sprdwl_ng.ko 2.0-sta-ap-mcc) 并在「网络设置 → 个人热点」新增「注入并发驱动」一键 root 注入兜底按钮",
-    "个人热点自动信道升级为 SCC 同信道并发优先（延迟 3-5ms 零丢包），支持 5G 80MHz、自定义 LAN 网段、网络详情弹窗，修复忘记 Wi-Fi 重启复活",
-    "彻底打通无线 CarPlay：修复 UNISOC 蓝牙大包丢包 (120B RFCOMM 分片)、mDNS 多播出口网卡绑定 ap0、修复 RequestScreen 误抢屏断流",
-    "修复缩略图泛白/绿屏花屏（改为纯软解 + 仅关键帧 -skip_frame nokey）",
-    "Apple HIG 级全局 UI 精简重构：8 页签对称布局、全站 iOS 胶囊开关、Apple 磨砂主题、网页居中确认弹窗、折叠区刷新记忆展开状态"
+    "OTA 升级涉及底层驱动/OTG 变更时自动落盘重启一次生效（已生效的盒子仍 3 秒热重启），并优化 OTA 源顺序消除 CDN 缓存滞后",
+    "系统更新页下方新增「电源与重启」：支持软启动（重启服务）、重启设备、冷启动（深度复位）与安全关机",
+    "内置 SY910 STA+AP 真并发驱动 (sprdwl_ng.ko 2.0-sta-ap-mcc) 及网络设置「注入并发驱动」一键 root 兜底入口",
+    "彻底打通无线 CarPlay（120B 蓝牙分片 + mDNS ap0 绑定 + RequestScreen 修复）、SCC 同信道并发优先、缩略图防花屏与 Apple HIG 全局 UI"
   ]
 }
