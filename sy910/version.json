@@ -2,16 +2,17 @@
   "app": "TSL哨兵云",
   "component": "tesla-sentry-go",
   "channel": "stable",
-  "version": "3.2.477",
-  "date": "2026-12-29",
+  "version": "3.2.478",
+  "date": "2026-12-30",
   "need_reboot": true,
-  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.477/tslsentryd-arm64",
-  "sha256": "913d90e4804044f53450473881841eb8d7852f1031ae48309a0b849bd0020554",
+  "binary_url": "https://github.com/chyou38/tslyun-910/releases/download/v3.2.478/tslsentryd-arm64",
+  "sha256": "22243370923b3de0e549c571c3fd522231320e5ca0305d2d45cabeb2329ee05c",
   "size": 15204514,
   "notes": [
-    "OTA 升级涉及底层驱动/OTG 变更时自动落盘重启一次生效（已生效的盒子仍 3 秒热重启），并优化 OTA 源顺序消除 CDN 缓存滞后",
-    "系统更新页下方新增「电源与重启」：支持软启动（重启服务）、重启设备、冷启动（深度复位）与安全关机",
-    "内置 SY910 STA+AP 真并发驱动 (sprdwl_ng.ko 2.0-sta-ap-mcc) 及网络设置「注入并发驱动」一键 root 兜底入口",
-    "彻底打通无线 CarPlay（120B 蓝牙分片 + mDNS ap0 绑定 + RequestScreen 修复）、SCC 同信道并发优先、缩略图防花屏与 Apple HIG 全局 UI"
+    "日志回传与诊断包自动采集默认接入 Cloudflare 中转收集站（push.864868.xyz），旧盒子自动迁移生效",
+    "OTA 升级涉及底层驱动/OTG 变更时自动落盘重启一次生效，并优化 OTA 源顺序消除 CDN 缓存滞后",
+    "系统更新页下方新增「电源与重启」：支持软启动、重启设备、冷启动与安全关机",
+    "内置 SY910 STA+AP 真并发驱动 (sprdwl_ng.ko) 及网络设置「注入并发驱动」一键 root 兜底入口",
+    "无线 CarPlay、SCC 同信道并发优先、缩略图防花屏与 Apple HIG 全局 UI"
   ]
 }
